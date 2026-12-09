@@ -1,5 +1,6 @@
 # رِيادة — Arabic entrepreneurship course (offline PWA)
-n**🌐 التطبيق مباشرة: https://aymenstudios.github.io/riyada/**
+
+**🌐 التطبيق مباشرة: https://aymenstudios.github.io/riyada/**
 
 For trainees at **vocational training centres and institutes**, made for **CDE Djelfa**.
 Design and development: **Aymen Abdelouahab** · Instagram: [@aymen_carbonaro](https://www.instagram.com/aymen_carbonaro/)
